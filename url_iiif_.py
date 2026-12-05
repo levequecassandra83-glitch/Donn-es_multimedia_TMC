@@ -1,18 +1,18 @@
 
-# Les 10 liens Gallica correspondant aux images sélectionnées
+# Les 10 liens Gallica IIIF correspondant aux images sélectionnées
 
 selection = [
     {
         "image": "Peau_dane.jpg",
         "manifest": "Peau_dane.json",
         "folio": "f188",
-        "url_gallica": "https://gallica.bnf.fr/view3if/ga/ark:/12148/bpt6k9739027s/f188"
+        "url_gallica": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9739027s/f188/full/full/0/native.jpg"
     },
     {
         "image": "Petite_sirene.jpg",
         "manifest": "Petite_sirene.json",
         "folio": "f9",
-        "url_gallica": "https://gallica.bnf.fr/view3if/ga/ark:/12148/bpt6k3052698c/f9"
+        "url_gallica": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3052698c/f9/full/full/0/native.jpg"
     },
     {
         "image": "belle.jpg",
@@ -48,13 +48,13 @@ selection = [
         "image": "petit_pois.jpg",
         "manifest": "petit_pois.json",
         "folio": "f166",
-        "url_gallica": "https://gallica.bnf.fr/ark:/12148/bpt6k9606451t/f166.double"
+        "url_gallica": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9606451t/f166/full/full/0/native.jpg"
     },
     {
         "image": "princesse.jpg",
         "manifest": "princesse.json",
         "folio": "f197",
-        "url_gallica": "https://gallica.bnf.fr/ark:/12148/bpt6k311584x/f197.item"
+        "url_gallica": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k311584x/f197/full/full/0/native.jpg"
     },
     {
         "image": "reine_neige.jpg",
