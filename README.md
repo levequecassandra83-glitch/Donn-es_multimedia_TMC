@@ -29,8 +29,8 @@ Jupyter Notebook : environnement d'exécution et de présentation des différent
 ### 2. Organisation du dépôt
 .   
 ├── 1re_tentative/  
-│   ├── ...     
-│
+│   ├── ...        
+│   
 ├── data/   
 │   ├── images/     
 │   ├── info/       
