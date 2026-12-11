@@ -1,6 +1,6 @@
 # Devoir final – Données multimédia : IIIF et détection d'objets avec YOLO
 
-Par : Maëliss Lefebvre, Cassandra Lévêque, Gallina Taira Iteka
+Par : Maëliss Lefebvre, Cassandra Lévêque, Gallina Taira Iteka  
 Source documentaire : Gallica – Bibliothèque nationale de France.
 ___
 
@@ -16,14 +16,14 @@ Ce travail porte sur la détection d'objets dans un corpus de dix illustrations 
 
 Le projet repose sur les technologies suivantes :
 
-Python 3 : langage de programmation utilisé pour le traitement des données.
-IIIF Image API : accès aux images numérisées, récupération de leurs dimensions et extraction de régions spécifiques.
-IIIF Presentation API : consultation des manifestes et des informations relatives aux documents.
-YOLO26n et YOLO26x (Ultralytics) : modèles de détection automatique d'objets.
-Pillow (PIL) : manipulation, redimensionnement et découpage des images.
-NumPy : opérations numériques.
-JSON : lecture des manifestes et des métadonnées.
-CSV : stockage et exportation des inventaires et des résultats.
+Python 3 : langage de programmation utilisé pour le traitement des données. 
+IIIF Image API : accès aux images numérisées, récupération de leurs dimensions et extraction de régions spécifiques.    
+IIIF Presentation API : consultation des manifestes et des informations relatives aux documents.    
+YOLO26n et YOLO26x (Ultralytics) : modèles de détection automatique d'objets.   
+Pillow (PIL) : manipulation, redimensionnement et découpage des images. 
+NumPy : opérations numériques.  
+JSON : lecture des manifestes et des métadonnées.   
+CSV : stockage et exportation des inventaires et des résultats. 
 Jupyter Notebook : environnement d'exécution et de présentation des différentes étapes du travail.
 
 ### 2. Organisation du dépôt
